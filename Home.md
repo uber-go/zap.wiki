@@ -1,1 +1,1 @@
-Just testing the wiki.
+This is a placeholder - before we cut a final 1.0 release, we'll have some documentation and FAQs here.
