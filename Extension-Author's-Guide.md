@@ -1,1 +1,0 @@
-Future home of an extension author's guide.
